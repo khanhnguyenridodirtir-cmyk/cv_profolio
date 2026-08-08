@@ -1,0 +1,124 @@
+/* ==========================================================================
+   10. MEDIA QUERIES (RESPONSIVE PHÙ HỢP CHO TABLET & MOBILE)
+   ========================================================================== */
+
+/* --- Màn hình nhỏ hơn 760px (Mobile & Tablet dọc) --- */
+@media (max-width: 760px) {
+  /* Khung chứa & Header */
+  .container,
+  .navigation {
+    width: min(100% - 32px, 1120px);
+  }
+
+  .site-header {
+    height: 64px;
+  }
+
+  /* Menu Hamburger trên Mobile */
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    top: 57px;
+    padding: 14px;
+    background: #fff;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    border-radius: 12px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .nav-links.is-open {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 10px;
+  }
+
+  .nav-links .nav-contact {
+    text-align: center;
+    margin-top: 5px;
+  }
+
+  /* Hero Section: Đổi từ 2 cột thành 1 cột (Đưa ảnh lên trước, chữ xuống sau) */
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 54px;
+    padding-block: 65px;
+  }
+
+  .hero-copy {
+    order: 2;
+  }
+
+  .hero-image-wrap {
+    order: 1;
+    width: min(270px, 75%);
+  }
+
+  .availability {
+    left: -25px;
+  }
+
+  /* Thu gọn khoảng cách các Section */
+  .section {
+    padding: 72px 0;
+  }
+
+  /* Chuyển toàn bộ Grid 2-3 cột thành 1 cột duy nhất */
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .two-column {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .projects-heading,
+  .footer-content {
+    display: block;
+  }
+
+  .projects-heading > p {
+    margin-top: 15px;
+  }
+
+  .footer-content {
+    padding-bottom: 45px;
+  }
+
+  .contact-links {
+    margin-top: 30px;
+  }
+
+  .modal-panel {
+    padding: 35px 25px;
+  }
+
+  .button-group {
+    flex-wrap: wrap;
+  }
+}
+
+/* --- Màn hình cực nhỏ (nhỏ hơn 390px - Điện thoại cỡ nhỏ) --- */
+@media (max-width: 390px) {
+  .hero h1 {
+    font-size: 2.55rem;
+  }
+
+  /* Nút bấm full chiều ngang màn hình */
+  .button {
+    width: 100%;
+  }
+}
